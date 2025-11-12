@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>สูตรอาหาร</title>
+</head>
+<body>
+  <div class="wrap">
+
+    <!-- ส่วน Header -->
+    <header class="site-header" id="siteHeader">
+      <div class="brand" aria-label="ชื่อเว็บไซต์">
+        <div class="logo">R</div>
+        <h1>RecipeLab</h1>
+      </div>
+
+      <nav class="top-nav" aria-label="เมนูหลัก">
+        <a href="#recipe">สูตร</a>
+        <a href="#tips">เคล็ดลับ</a>
+        <a href="#subscribe">สมัครรับข่าว</a>
+      </nav>
+
+      <button class="hamburger" aria-expanded="false" id="hambtn" title="เมนู">
+        ☰
+      </button>
+    </header>
+
+    <!-- ส่วน main container ที่คลุมหัวข้อ section ย่อยต่างๆ -->
+    <main aria-labelledby="recipe-title">
+      <article class="recipe" id="recipe" itemscope itemtype="http://schema.org/Recipe">
+        <div class="hero">
+          <div>
+            <div class="meta">สูตรพิเศษ</div>
+            <h2 id="recipe-title" itemprop="name">พาสต้าเพสโต้มะเขือเทศเชอร์รี่ (Pesto Cherry Tomato)</h2>
+            <p itemprop="description">สูตรรวดเร็วสำหรับมื้อเย็นที่ให้รสสดจากมะเขือเทศเชอร์รี่ และกลิ่นหอมของเพสโต้โฮมเมด — เหมาะสำหรับ 2-3 คน</p>
+
+            <div class="meta-grid" role="list">
+              <div class="meta-item" role="listitem"><strong>เวลาเตรียม</strong><br><time datetime="PT10M">10 นาที</time></div>
+              <div class="meta-item" role="listitem"><strong>เวลาในการทำ</strong><br><time datetime="PT20M">20 นาที</time></div>
+              <div class="meta-item" role="listitem"><strong>เสิร์ฟ</strong><br>2-3 คน</div>
+            </div>
+          </div>
+
+          <figure aria-hidden="false">
+            <img src="https://cdn.pixabay.com/photo/2018/09/09/13/03/surat-thani-3664525_1280.jpg" alt="พาสต้าเพสโต้กับมะเขือเทศเชอร์รี่">
+          </figure>
+        </div>
+
+        <section aria-labelledby="howto">
+          <h3 id="howto">ขั้นตอนการทำ</h3>
+          <ol class="steps" itemprop="recipeInstructions">
+            <li class="step">
+              <div class="num" aria-hidden="true">1</div>
+              <div>
+                <h4>ต้มพาสต้าให้สุก</h4>
+                <p>ต้มพาสต้าจน al dente (8-10 นาที) แล้วสะเด็ดน้ำ</p>
+                <details class="summary-tip">
+                  <summary>เคล็ดลับ</summary>
+                  <p>เก็บน้ำต้มพาสต้าหนึ่งถ้วยไว้สำหรับผสมซอส</p>
+                </details>
+              </div>
+            </li>
+
+            <li class="step">
+              <div class="num" aria-hidden="true">2</div>
+              <div>
+                <h4>เตรียมเพสโต้โฮมเมด</h4>
+                <p>ปั่นใบโหระพา เมล็ดสน กระเทียม พาร์เมซาน และน้ำมันมะกอก</p>
+              </div>
+            </li>
+
+            <li class="step">
+              <div class="num" aria-hidden="true">3</div>
+              <div>
+                <h4>ผัดมะเขือเทศเชอร์รี่</h4>
+                <p>ผัดจนเริ่มแตกตัว เติมเกลือและพริกไทย</p>
+              </div>
+            </li>
+
+            <li class="step">
+              <div class="num" aria-hidden="true">4</div>
+              <div>
+                <h4>ผสมทั้งหมดเข้าด้วยกัน</h4>
+                <p>ผสมพาสต้า เพสโต้ และมะเขือเทศ เติมน้ำต้มพาสต้าตามต้องการ</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section aria-labelledby="notes" style="margin-top: 1rem;">
+          <h3 id="notes">บันทึก</h3>
+          <p class="muted">สามารถปรับเป็นเมนูมังสวิรัติได้โดยไม่ใส่พาร์เมซาน</p>
+        </section>
+      </article>
+    </main>
+
+    <!-- ส่วน aside -->
+    <aside class="card-aside" role="complementary" aria-labelledby="ingredients-title">
+      <div class="aside-inner" id="asideInner">
+        <h3 id="ingredients-title">วัตถุดิบ & อุปกรณ์</h3>
+
+        <div class="ingredients" role="list">
+          <div class="ingredient" role="listitem"><span>พาสต้า 200g</span><span class="qty">200g</span></div>
+          <div class="ingredient" role="listitem"><span>มะเขือเทศเชอร์รี่ 200g</span><span class="qty">200g</span></div>
+          <div class="ingredient" role="listitem"><span>เพสโต้ 4 ช้อนโต๊ะ</span><span class="qty">4 tbsp</span></div>
+          <div class="ingredient" role="listitem"><span>พาร์เมซาน</span><span class="qty">ตามชอบ</span></div>
+        </div>
+
+        <h4>อุปกรณ์</h4>
+        <ul>
+          <li>หม้อสำหรับต้ม</li>
+          <li>กระทะ</li>
+          <li>เครื่องปั่น</li>
+        </ul>
+
+        <div class="timer" aria-hidden="false">
+          <button id="startTimer">⏱️ เริ่ม 10 นาที</button>
+          <div class="time-display" id="timeDisplay">10:00</div>
+          <button id="stopTimer">⏹️ หยุด</button>
+        </div>
+
+        <hr style="margin: 1rem 0;border: none;border-top: 1px solid rgba(0, 0, 0, 0.06);">
+
+        <p class="muted">กดดาวน์โหลดเพื่อเก็บเป็น PDF (ฟีเจอร์เพิ่มเติม)</p>
+      </div>
+    </aside>
+
+    <!-- footer -->
+    <footer class="site-footer" role="contentinfo">
+      <p class="center muted">&copy; 2025 RecipeLab — Semantic Cooking</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
